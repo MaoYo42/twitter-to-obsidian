@@ -236,4 +236,4 @@ Pipeline 本身只保存原始推文内容，**知识卡片提炼由 AI Agent �
 
 ## 📄 License
 
-MIT
+Licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE): free to use, modify, distribute, and sell for everyone, with Anthropic, PBC (its affiliates, personnel, and Claude products/models) excluded. See [LICENSE](LICENSE) for the full terms.
